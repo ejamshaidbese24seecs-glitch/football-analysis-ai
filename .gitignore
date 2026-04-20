@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+training/
+*.pt
+*.pkl
+*.mp4
+*.avi
+.venv/
